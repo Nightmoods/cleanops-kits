@@ -1,0 +1,5 @@
+PUBLISH_CHECKLIST.md
+verify_distribution_pack.py
+__pycache__/
+*.pyc
+.env

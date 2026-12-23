@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shopify Return Policy Audit: Catching Window, DOA &amp; Customs Traps | CleanOps Kits</title>
+  <meta name="description" content="Audit your Shopify return policy for return-window conflicts, opened-item restocking gaps, DOA resolution blind spots, and international customs chargebacks." />
+  <link rel="canonical" href="https://nightmoods.github.io/cleanops-kits/shopify-return-policy-audit.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Shopify Return Policy Audit: Catching Window, DOA &amp; Customs Traps" />
+  <meta property="og:description" content="Practical guide to finding and fixing the highest-risk Shopify return, shipping, and customs policy contradictions before they trigger disputes." />
+  <meta property="og:image" content="https://nightmoods.github.io/cleanops-kits/assets/shopify-kit.png" />
+  <meta property="og:url" content="https://nightmoods.github.io/cleanops-kits/shopify-return-policy-audit.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Shopify Support Ops & Policy-Audit Kit",
+    "description": "15 publish-gated Shopify FAQ templates (CSV), 11 zero-leak support macros, 3 Tier 1/Tier 2 SOPs, 15-point policy contradiction checklist, worked example, and local Python QA script.",
+    "image": "https://nightmoods.github.io/cleanops-kits/assets/shopify-kit.png",
+    "brand": { "@type": "Brand", "name": "CleanOps Kits" },
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "29.00",
+      "availability": "https://schema.org/InStock",
+      "url": "https://cleanopskits.gumroad.com/l/shopify-support-ops-kit"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">CleanOps<span>Kits</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="etsy-star-seller-support-workflow.html">Etsy Guide</a>
+        <a href="saas-chargeback-evidence-checklist.html">SaaS Guide</a>
+        <a href="ecommerce-return-adjusted-margin.html">Margin Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="guide">
+      <span class="badge badge-emerald">Shopify &amp; DTC Support Ops</span>
+      <h1>Shopify Return Policy Audit: Catching Window, DOA &amp; Customs Traps</h1>
+      <p class="lead">
+        Most Shopify support escalations and friendly-fraud chargebacks do not happen because a store has an unfair policy?”they happen because two pages on the same storefront silently contradict each other.
+      </p>
+
+      <h2>1. The Return-Window &amp; Start-Trigger Contradiction</h2>
+      <p>
+        A remarkably common Shopify failure mode is legacy copy drift: your footer Refund Policy states <em>"30 calendar days from delivery,"</em> while a product-page FAQ accordion copied from an older theme states <em>"14 days from purchase."</em> When a customer submits a return on day 18, Tier 1 support agents either improvise an unapproved denial or guess a policy exception.
+      </p>
+      <p>
+        To eliminate this dispute class, audit every customer-facing surface?”footer Refund Policy, checkout summary, product-page tabs, and post-purchase emails?”and lock them to one authoritative window and one explicit start trigger (delivery scan vs. order date).
+      </p>
+
+      <h2>2. Opened, Lightly Used Items &amp; Restocking Blind Spots</h2>
+      <p>
+        Standard Shopify return templates often state that items must be returned <em>"in their original box with all accessories."</em> That wording leaves a massive operational hole: what if a buyer opens an appliance, tests it once, wipes it down, and packs it back into the original box?
+      </p>
+      <p>
+        If your policy never states whether opened or lightly tested products are eligible for return?”or whether a restocking/sanitization fee applies?”agents cannot answer routine return inquiries without escalating to the founder. Document your exact rule upfront ("unopened/sealed only" vs. "lightly tested accepted with an explicit fee") and mirror it in your support macros.
+      </p>
+
+      <h2>3. Damaged-on-Arrival (DOA) Mechanics &amp; Escalation Gates</h2>
+      <p>
+        Even stores that publish a 7-calendar-day damaged-in-transit window routinely leave three operational mechanics undocumented:
+      </p>
+      <ul>
+        <li><strong>Outbound shipping refunds:</strong> On a verified DOA refund, is original expedited or international outbound shipping refunded alongside the item price?</li>
+        <li><strong>Inspection timing:</strong> Does the replacement ship upon photo verification (box + item photos), or only after the damaged parcel arrives back at your warehouse?</li>
+        <li><strong>International DOA postage:</strong> If standard international returns are buyer-paid, who pays return postage (or is physical return waived) when an international order arrives cracked?</li>
+      </ul>
+
+      <h2>4. International Customs Duties &amp; Refused Deliveries</h2>
+      <p>
+        Shipping internationally without explicitly stating DDU/DAP vs. DDP duty responsibility invites high-ticket disputes. When a carrier invoices a buyer for local VAT, import duties, and brokerage fees, buyers frequently ask whether the store reimburses the bill?”or threaten to refuse delivery.
+      </p>
+      <p>
+        Your Shipping Policy and support macros should advise customers to pause before refusing a customs-held parcel and clearly state how refused shipments are handled (such as deducting return-to-sender fees or non-refundability if abandoned by the carrier).
+      </p>
+
+      <h2>5. Why Publish-Gating Your Help Center CSV Prevents Leaks</h2>
+      <p>
+        Before importing FAQs into Shopify Help Center, Gorgias, or Zendesk, tag every row with an explicit <code>publish_status</code>: <code>READY_TO_PUBLISH</code> for verified store facts and <code>HOLD_OWNER_CONFIRMATION</code> for any policy area with an unresolved gap. Filter to <code>READY_TO_PUBLISH</code> before import so half-baked guesses never reach live customers.
+      </p>
+
+      <div class="callout callout-amber">
+        <strong>Note:</strong> Always verify regional consumer-protection and tax/customs rules applicable to your target markets before finalizing your Refund and Shipping Policies.
+      </div>
+
+      <div class="cta-box">
+        <h2 style="margin-top:0;">Ready to Deploy a Zero-Hallucination Shopify Support System?</h2>
+        <p>
+          The <strong>Shopify Support Ops &amp; Policy-Audit Kit ($29)</strong> includes 15 publish-gated FAQ templates (CSV), 11 copy-paste macros with Agent Notes strictly above every reply block, 3 Tier 1/Tier 2 SOPs, the full 15-point contradiction audit checklist, a complete worked example, and a local Python 3 QA validator.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://cleanopskits.gumroad.com/l/shopify-support-ops-kit">Get Shopify Kit ??$29</a>
+          <a class="btn btn-amber" href="https://cleanopskits.gumroad.com/l/cleanops-complete-bundle">Get All 4 Kits Bundle ??$69 (Save $57)</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><a href="index.html">&larr; Back to CleanOps Kits Catalog</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Return-Adjusted E-Commerce Margin &amp; Break-Even ROAS Formula Guide | CleanOps Kits</title>
+  <meta name="description" content="Calculate true e-commerce unit contribution margin, break-even ROAS, and return-adjusted profit after discounts, payment/platform fees, shipping subsidies, and return drag." />
+  <link rel="canonical" href="https://nightmoods.github.io/cleanops-kits/ecommerce-return-adjusted-margin.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Return-Adjusted E-Commerce Margin &amp; Break-Even ROAS Formula Guide" />
+  <meta property="og:description" content="Worked formula guide for e-commerce contribution margin, break-even ROAS, and return drag across Direct Store and Marketplace channels." />
+  <meta property="og:image" content="https://nightmoods.github.io/cleanops-kits/assets/ecommerce-vault.png" />
+  <meta property="og:url" content="https://nightmoods.github.io/cleanops-kits/ecommerce-return-adjusted-margin.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "E-Commerce Return, Margin & Supplier Ops Vault",
+    "description": "4 import-ready CSV trackers (SKU unit economics, returns/RMA log, supplier directory & PO terms, reorder & cashflow), 3 weekly/monthly ops SOPs, 12-point margin leak checklist, fictional sample datasets, and pure Python 3 audit CLI.",
+    "image": "https://nightmoods.github.io/cleanops-kits/assets/ecommerce-vault.png",
+    "brand": { "@type": "Brand", "name": "CleanOps Kits" },
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "39.00",
+      "availability": "https://schema.org/InStock",
+      "url": "https://cleanopskits.gumroad.com/l/ecommerce-ops-vault"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">CleanOps<span>Kits</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="shopify-return-policy-audit.html">Shopify Guide</a>
+        <a href="etsy-star-seller-support-workflow.html">Etsy Guide</a>
+        <a href="saas-chargeback-evidence-checklist.html">SaaS Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="guide">
+      <span class="badge badge-emerald">Unit Economics &amp; Profit Ops</span>
+      <h1>Return-Adjusted E-Commerce Margin &amp; Break-Even ROAS Guide</h1>
+      <p class="lead">
+        Headline gross margin hides the real leaks in e-commerce: promo-code stacking, free-shipping subsidies, channel referral fees, ad spend, and non-resellable returns. Here is the exact unit-economics math to run before scaling any SKU.
+      </p>
+
+      <h2>1. Core Unit-Economics Formulas</h2>
+      <p>
+        Start from actual <strong>Net Revenue</strong> after average discounts?”not list price?”and separate pre-ad variable costs from customer acquisition spend so your Break-Even ROAS stays mathematically accurate:
+      </p>
+      <div class="formula-box">
+<pre>Net Revenue              = unit_price Ã— (1 - avg_discount_pct / 100)
+Pre-Ad Variable Costs    = landed_cogs + outbound_shipping_subsidy + payment_fee + platform_fee
+Pre-Ad Margin ($)        = Net Revenue - Pre-Ad Variable Costs
+Break-Even ROAS          = Net Revenue / Pre-Ad Margin ($)
+Contribution Margin ($)  = Pre-Ad Margin ($) - ad_spend_per_order
+Return-Adjusted Margin   = Contribution Margin ($) - (return_rate_pct / 100) Ã— (Net Revenue + outbound_shipping_subsidy)</pre>
+      </div>
+
+      <h2>2. Worked Example (Direct Store SKU)</h2>
+      <p>
+        Suppose a Direct Store product sells at a <strong>$48.00</strong> list price with a <strong>10%</strong> average discount, <strong>$12.00</strong> landed COGS (product + inbound freight + packaging), <strong>$3.50</strong> outbound shipping subsidy, <strong>2.9%</strong> payment processing fee, <strong>0%</strong> marketplace fee, <strong>$9.00</strong> ad spend per order, and an <strong>8%</strong> expected return rate:
+      </p>
+      <ul>
+        <li><strong>Net Revenue:</strong> <code>$48.00 Ã— 0.90 = $43.20</code></li>
+        <li><strong>Payment Fee (2.9%):</strong> <code>$43.20 Ã— 0.029 = $1.25</code></li>
+        <li><strong>Pre-Ad Variable Costs:</strong> <code>$12.00 + $3.50 + $1.25 = $16.75</code></li>
+        <li><strong>Pre-Ad Margin:</strong> <code>$43.20 - $16.75 = $26.45 (61.2%)</code> &rarr; <strong>Break-Even ROAS = <code>1.63x</code></strong></li>
+        <li><strong>Contribution Margin (After $9 Ad Spend):</strong> <code>$26.45 - $9.00 = $17.45 (40.4%)</code></li>
+        <li><strong>Expected Return Drag (8%):</strong> <code>0.08 Ã— ($43.20 + $3.50) = $3.74</code></li>
+        <li><strong>Return-Adjusted Effective Margin:</strong> <code>$17.45 - $3.74 = $13.71 (31.7%)</code></li>
+      </ul>
+      <p>
+        Notice how an 8% return rate quietly removes <strong>8.7 percentage points</strong> of effective margin?”and even more when returned units arrive non-resellable.
+      </p>
+
+      <h2>3. Connect Returns Directly to Listings &amp; Suppliers</h2>
+      <p>
+        Tracking return rates in isolation is not enough. Tag every RMA with a structured reason code (<code>DAMAGED_IN_TRANSIT</code>, <code>FIT_OR_SIZE_MISMATCH</code>, <code>DEFECTIVE_BATCH</code>) and a <code>resellable</code> flag so weekly reviews distinguish packaging fixes from listing-copy mismatches and supplier batch defects before your supplier defect-claim window closes.
+      </p>
+
+      <div class="callout callout-amber">
+        <strong>Fee &amp; Accounting Note:</strong> Payment fees, marketplace referral fees, shipping tariffs, and tax/VAT rules vary by channel and region. Verify live rates in your own dashboards and consult a qualified accountant before making financial decisions.
+      </div>
+
+      <div class="cta-box">
+        <h2 style="margin-top:0;">Automate Your SKU Margin, Return &amp; Supplier Audits</h2>
+        <p>
+          Try our free single-SKU calculator in the GitHub repo (<code>free-tools/single_sku_breakeven.py</code>), or upgrade to the <strong>E-Commerce Return, Margin &amp; Supplier Ops Vault ($39)</strong> for 4 import-ready CSV trackers, 3 weekly/monthly SOPs, sample datasets, and the multi-SKU Python 3 audit CLI.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://cleanopskits.gumroad.com/l/ecommerce-ops-vault">Get Ops Vault ??$39</a>
+          <a class="btn btn-amber" href="https://cleanopskits.gumroad.com/l/cleanops-complete-bundle">Get All 4 Kits Bundle ??$69 (Save $57)</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><a href="index.html">&larr; Back to CleanOps Kits Catalog</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nightmoods.github.io/cleanops-kits/sitemap.xml
